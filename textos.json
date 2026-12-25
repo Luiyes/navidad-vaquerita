@@ -1,0 +1,150 @@
+{
+  "nombre": "Merci",
+  "apodo": "Vaquerita",
+  "firma": "El Comisario",
+  "etiqueta": "CORREO ESPECIAL DEL POLO NORTE",
+  "temporada": "NAVIDAD · 2026",
+  "bienvenida": {
+    "antes": "Para ti,",
+    "titulo": "Vaquerita",
+    "subtitulo": "Tienes una entrega especial… cachetona",
+    "texto": "Directamente desde el Polo Norte, con una pequeña intervención del Comisario (Casi me da gripe xd). No hace falta envolver nada: este regalo se abre con curiosidad y una sonrisa.",
+    "boton": "A ver qué me trajiste",
+    "nota": "Hecho con cariño. Entregado con una sonrisa."
+  },
+  "sorpresas": [
+    {
+      "icono": "💛",
+      "etiqueta": "UN RECORDATORIO",
+      "titulo": "Qué bonito coincidir contigo.",
+      "texto": "Entre tantas cosas que pasaron durante el año, hay personas con las que da gusto coincidir. Tú eres una de ellas, Vaquerita c:",
+      "boton": "Sigue… que esto se está poniendo bonito"
+    },
+    {
+      "icono": "🌟",
+      "etiqueta": "UN DESEO PARA TI",
+      "titulo": "Que te pasen cosas bonitas.",
+      "texto": "Deseo que esta Navidad a pesar de todo tengas motivos para reír :D, tiempo para compartir con tu familia y las negritasss. Y que el próximo año sea mejor para todos y venga con momentos que después si dé gusto recordar..",
+      "boton": "¿Y mi regalo?"
+    },
+    {
+      "icono": "🤠",
+      "etiqueta": "CONFESIÓN DEL COMISARIO",
+      "titulo": "Hubo un pequeño problema…",
+      "texto": "Envolver sushi era complicado, las alitas podían manchar la carta y el helado no iba a sobrevivir al calor de Guayaquil… Así que tuve que ingeniarme y buscar otra forma de entregarte tu regalito.",
+      "boton": "Entrar a la fábrica de regalos"
+    }
+  ],
+  "fabrica": {
+    "etiqueta": "EL TALLER DEL BAMBINO",
+    "titulo": "Un poquito de magia para ti.",
+    "texto": "¿Qué se le antoja hoy a la Vaquerita? Espero que no este estresada. Puede elegir más de una opción. Es hora de consentirse.",
+    "vacio": "Elige un regalo y descubre lo que hay dentro.",
+    "boton": "Ahora sí: quiero mi regalo",
+    "opciones": [
+      {
+        "id": "sonrisa",
+        "icono": "😄",
+        "titulo": "Una sonrisa",
+        "detalle": "Las ocurrencias de un payaso",
+        "mensajes": [
+          "1. ¿Cuál es el colmo de un electricista? — Que su esposa se llame Luz y sus hijos le sigan la corriente.\n\n2. Buenas tardes. Busco trabajo ¿Le interesa de jardinero? ¿Dejar dinero? ¡Si lo que busco es trabajo!.\n\nY la especialidad de la casaa\n3. ¿Que come la luna? No lo se. Yo tampoco pero hoy salio llena xd.",
+          "Si hoy no sabes qué hacer, empieza por sonreír, no olvides el jijij. Si no funciona, probamos con sushi y finalmente recuerda que solo Dios hace al hombre y a la mujer feliz :D. — El Comisario"
+        ]
+      },
+      {
+        "id": "animo",
+        "icono": "🌟",
+        "titulo": "Un poquito de ánimo",
+        "detalle": "Si anda aburrida",
+        "mensajes": [
+          "Vaquerita, no se estrese mucho, respire y busque siempre algo positivo, todo en algun momento mejora, siempre hay un final felizz",
+          "Ojalá hoy puedas recordar algo bonito de ti, aunque sea pequeño. Yo te recuerdo uno de muchoss: Tus ojos."
+        ]
+      },
+      {
+        "id": "abrazo",
+        "icono": "🫂",
+        "titulo": "Un abrazo Psicologico",
+        "detalle": "De los que te apachurran",
+        "mensajes": [
+          "Aquí va un abrazo de esos que acompañan sin hacer muchas preguntas. Perdon por todo lo que te hice pasar este año..",
+          "Llegó otro abrazo, Vaquerita. Sin apuro, sin condiciones y con mucho cariño del Comisario."
+        ]
+      },
+      {
+        "id": "sorpresa",
+        "icono": "🎁",
+        "titulo": "Sorpréndeme",
+        "detalle": "Hay una sorpresa pendiente",
+        "mensajes": [
+          "¡Te ganaste un cupon del Comisario! Ya que no puedes salirrr, tu misión es elegir qué comer y espero en algun momento poder cumplirlo de manera segura y con aprobacion."
+        ]
+      }
+    ]
+  },
+  "cupon": {
+    "etiqueta": "ESTA PARTE SÍ SE CANJEA",
+    "titulo": "Tú eliges. Yo invito.",
+    "texto": "Buena comida y un ratito para pasarla bien. La Vaquerita elige el menú:",
+    "planes": [
+      {
+        "id": "sushi",
+        "icono": "🍣",
+        "nombre": "Sushi",
+        "texto": "Una misión importante: decidir qué rolls pedir.",
+        "invitacion": "Sushi invitado por el Comisario"
+      },
+      {
+        "id": "alitas",
+        "icono": "🍗",
+        "nombre": "Alitas",
+        "texto": "Se vale ensuciarse los dedos y pedir otra salsa.",
+        "invitacion": "Alitas invitadas por el Comisario"
+      },
+      {
+        "id": "helado",
+        "icono": "🍦",
+        "nombre": "Helado",
+        "texto": "Para disfrutar sin apuro antes de que se derrita.",
+        "invitacion": "Helado invitado por el Comisario"
+      }
+    ],
+    "tarjeta": "CUPÓN NAVIDEÑO",
+    "vale": "Vale por tu comida favorita, invitada por el Comisario.",
+    "fecha": "Coordinamos por chat, de forma segura y con aprobación.",
+    "condicion": "Para disfrutar en casa, con cariño del Comisario.",
+    "descargar": "Guardar mi cupón",
+    "nota": "Guarda la tarjeta y envíasela al Comisario para coordinar. Tu elección no se envía automáticamente.",
+    "boton": "Todavía hay una cartita para ti",
+    "entrega": "Comida invitada o enviada por delivery."
+  },
+  "carta": {
+    "etiqueta": "LO MÁS IMPORTANTE VA AQUÍ",
+    "titulo": "Feliz Navidad, Vaquerita.",
+    "saludo": "Merci:",
+    "parrafos": [
+      "Quería regalarte un detalle distinto, algo que pudieras abrir y explorar, y que te sacara una sonrisa. Asi que tuve que ingeniarmelaa :D",
+      "Me alegra tenerte en mi vida y poder compartir contigo conversaciones, risas y cosas que todavía tenemos pendientes. Perdon por las cosas malas que pasaste este año por mi culpa, espero este año ya no ser un problema para tu vida, como te dijo quiero sumarte y hacer las cosas bien.",
+      "Espero que esta Navidad te traiga cariño, tranquilidad y muchos momentos bonitos. Y que en el próximo año sea mejor y diferente. Dios te bendiga y te de el mejor regalo.",
+      "Por ahora, aquí te dejo este pequeño regalo, espero que te haya gustadoo, un abrazo grande y no olvides que Te Queri y Te Quiero Vaquerita."
+    ],
+    "despedida": "Con cariño,",
+    "boton": "Pedir otro abrazo",
+    "abrazo": "¡Otro abrazo para la Vaquerita! Estos no se agotan."
+  },
+  "interfaz": {
+    "volver": "Volver",
+    "inicio": "Volver a abrir mi regalo",
+    "nieve": "Nieve",
+    "etapas": [
+      "Tu regalo",
+      "Sorpresas",
+      "La fábrica",
+      "Tu plan",
+      "La carta"
+    ],
+    "pie": "Un pequeño regalo, un montón de cariño.",
+    "descarga_ok": "Cupón listo. Si tu teléfono lo abre en otra pestaña, mantén pulsada la imagen para guardarla."
+  }
+}
